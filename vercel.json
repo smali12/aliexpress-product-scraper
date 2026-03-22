@@ -1,0 +1,8 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "installCommand": "cd gui && pnpm install",
+  "buildCommand": "cd gui && pnpm build",
+  "outputDirectory": "gui/.next",
+  "devCommand": "cd gui && pnpm dev"
+}
